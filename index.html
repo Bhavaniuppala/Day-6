@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample Dynamic Website</title>
+</head>
+<body onload="checkLogin">
+    <header>
+        <div class="header-container">
+            <h1>Sample Dynamic Websites</h1>
+             <button onclick="logout()" class="logout-btn">Logout</button>
+             <nav>
+                <ul>
+                    <li><a href="#" id="home" onclick="loadPage('home')">Home</a></li>
+                    <li><a href="#" id="about" onclick="loadPage('about')">About</a></li>
+                    <li><a href="#" id="services" onclick="loadPage('services')">Services</a></li>
+                    <li><a href="#" id="contact" onclick="loadPage('contact')">Contact</a></li>
+                </ul>
+             </nav>
+            
+        </div>
+    </header>
+    <main>
+        <section id="content"></section>
+    </main>
+    <footer>
+        <p> 2026 My Sample Dynamic Website</p>
+    </footer>
+    <script src="script.js"></script>    
+</body>
+</html>
